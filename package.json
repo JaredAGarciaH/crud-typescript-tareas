@@ -1,0 +1,22 @@
+{
+  "name": "crud-typescript-tareas",
+  "version": "1.0.0",
+  "description": "Ejercicio CRUD en TypeScript para consola basado en tareas.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "node",
+    "crud",
+    "tasks"
+  ],
+  "author": "Nombre del alumno",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5"
+  }
+}
