@@ -13,7 +13,7 @@
     "crud",
     "tasks"
   ],
-  "author": "Nombre del alumno",
+  "author": "Jared Alejandro Garcia Hoyos",
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^20.12.12",
